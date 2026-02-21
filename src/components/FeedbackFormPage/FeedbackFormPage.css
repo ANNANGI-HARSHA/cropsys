@@ -1,0 +1,132 @@
+/* FeedbackFormPage.css */
+
+/* Container */
+.feedback-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 25px;
+  background-color: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.feedback-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2f855a; /* greenish */
+}
+
+/* Form */
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.feedback-form input,
+.feedback-form select,
+.feedback-form textarea {
+  padding: 10px 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: all 0.2s ease-in-out;
+}
+
+.feedback-form input:focus,
+.feedback-form select:focus,
+.feedback-form textarea:focus {
+  border-color: #2f855a;
+  box-shadow: 0 0 5px rgba(47,133,90,0.4);
+  outline: none;
+}
+
+/* Labels */
+.feedback-form label {
+  font-weight: 500;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+/* Textarea */
+.feedback-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Submit Button */
+.feedback-form button {
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: #2f855a;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.feedback-form button:hover {
+  background-color: #276749;
+  transform: translateY(-2px);
+}
+
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Modal Content */
+.modal-content {
+  background-color: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 400px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.modal-content p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.modal-content button {
+  padding: 10px 20px;
+  font-size: 14px;
+  background-color: #2f855a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.modal-content button:hover {
+  background-color: #276749;
+  transform: translateY(-1px);
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  .feedback-container {
+    margin: 20px;
+    padding: 20px;
+  }
+  .feedback-form button, .modal-content button {
+    width: 100%;
+  }
+}

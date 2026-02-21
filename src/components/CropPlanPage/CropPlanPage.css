@@ -1,0 +1,50 @@
+.topcrops-wrapper {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.weather-info {
+  margin-bottom: 20px;
+}
+
+.topcrops-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.crop-card {
+  background: #f0f0f0;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  padding: 15px;
+}
+
+.crop-summary {
+  cursor: pointer;
+}
+
+.crop-plan {
+  margin-top: 15px;
+  text-align: left;
+  background: #fff;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.stage-card {
+  margin-bottom: 10px;
+}
+
+.stage-card h4 {
+  margin-bottom: 5px;
+}
+
+.stage-card ul {
+  margin: 0;
+  padding-left: 20px;
+}

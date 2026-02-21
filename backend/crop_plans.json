@@ -1,0 +1,563 @@
+{
+  "rice": {
+    "land_preparation": [
+      "Plough the field 2–3 times to loosen the soil.",
+      "Puddle the soil with water and level it.",
+      "Remove weeds, stones, and prepare bunds to hold water."
+    ],
+    "seed_selection_and_sowing": [
+      "Choose high-yielding, pest-resistant seeds.",
+      "Soak seeds in water for 24 hours, then incubate for sprouting.",
+      "Raise nursery beds for 20–25 days and then transplant seedlings."
+    ],
+    "irrigation_and_fertilization": [
+      "Maintain 2–5 cm standing water in the field.",
+      "Apply NPK fertilizer in 3 splits – at transplanting, tillering, and panicle stage."
+    ],
+    "weed_and_pest_management": [
+      "Remove weeds manually or use pre-emergence herbicide.",
+      "Monitor for stem borers, leaf folders, and brown planthoppers.",
+      "Apply neem oil or recommended pesticides if pests appear."
+    ],
+    "growth_monitoring": [
+      "Check for yellowing leaves (nutrient deficiency).",
+      "Observe crop height, tillering, and flowering stage."
+    ],
+    "harvesting": [
+      "Harvest when 80–85% of grains turn golden yellow.",
+      "Cut plants with sickles, dry them for 2–3 days, and thresh.",
+      "Store in clean, dry bags."
+    ]
+  },
+  "maize": {
+    "land_preparation": [
+      "Plough soil 2–3 times for fine tilth.",
+      "Level the field and prepare ridges/furrows for sowing."
+    ],
+    "seed_selection_and_sowing": [
+      "Use hybrid, disease-free maize seeds.",
+      "Sow seeds at 20–25 cm spacing in rows 60–75 cm apart."
+    ],
+    "irrigation_and_fertilization": [
+      "Irrigate at sowing, knee-height, tasseling, and grain filling stages.",
+      "Apply 120:60:40 kg NPK per hectare in splits."
+    ],
+    "weed_and_pest_management": [
+      "Weed at 20–25 days after sowing.",
+      "Control fall armyworm using neem extract or recommended pesticide."
+    ],
+    "growth_monitoring": [
+      "Check crop weekly for pests and nutrient deficiencies.",
+      "Support plants if lodging occurs."
+    ],
+    "harvesting": [
+      "Harvest when husks dry and kernels harden.",
+      "Dry cobs in shade and store in gunny bags."
+    ]
+  },
+  "chickpea": {
+    "land_preparation": [
+      "Plough soil once deeply and twice lightly.",
+      "Ensure good drainage, as chickpea is sensitive to waterlogging."
+    ],
+    "seed_selection_and_sowing": [
+      "Choose wilt-resistant varieties.",
+      "Sow seeds 30 cm apart in rows with 10 cm spacing."
+    ],
+    "irrigation_and_fertilization": [
+      "Usually rainfed; irrigate only at pod initiation and grain filling.",
+      "Apply phosphorus and potassium at sowing."
+    ],
+    "weed_and_pest_management": [
+      "Do weeding at 25–30 days after sowing.",
+      "Watch for pod borers and apply neem spray or insecticide."
+    ],
+    "growth_monitoring": [
+      "Check weekly for yellowing or stunted plants.",
+      "Ensure good flowering and pod setting."
+    ],
+    "harvesting": [
+      "Harvest when pods turn brown and dry.",
+      "Dry in sun for 2–3 days before threshing."
+    ]
+  },
+  "kidneybeans": {
+    "land_preparation": [
+      "Choose fertile, well-drained loamy soil.",
+      "Plough 2 times and prepare fine seedbed."
+    ],
+    "seed_selection_and_sowing": [
+      "Select certified seeds.",
+      "Sow seeds directly with 30–40 cm spacing."
+    ],
+    "irrigation_and_fertilization": [
+      "Irrigate lightly during flowering and pod formation.",
+      "Apply starter nitrogen and phosphorus."
+    ],
+    "weed_and_pest_management": [
+      "Weed 2–3 times during crop cycle.",
+      "Watch for aphids, whiteflies, and spray neem or pesticide if needed."
+    ],
+    "growth_monitoring": [
+      "Check plants weekly for growth and pod setting."
+    ],
+    "harvesting": [
+      "Harvest when pods are fully dry and brittle.",
+      "Thresh and dry before storage."
+    ]
+  },
+  "pigeonpeas": {
+    "land_preparation": [
+      "Deep ploughing followed by harrowing.",
+      "Ensure soil is well-drained."
+    ],
+    "seed_selection_and_sowing": [
+      "Use certified seeds of improved varieties.",
+      "Sow at 60–90 cm spacing at onset of monsoon."
+    ],
+    "irrigation_and_fertilization": [
+      "Rainfed crop; irrigate only during drought.",
+      "Apply basal dose of phosphorus and potash."
+    ],
+    "weed_and_pest_management": [
+      "Weed manually at 20 and 40 days after sowing.",
+      "Control pod borers using pheromone traps."
+    ],
+    "growth_monitoring": [
+      "Check weekly for plant growth and pest attack."
+    ],
+    "harvesting": [
+      "Harvest when 75% pods turn brown.",
+      "Dry under shade and store properly."
+    ]
+  },
+  "mothbeans": {
+    "land_preparation": [
+      "Prepare well-drained sandy loam soil.",
+      "Plough 2–3 times for fine tilth."
+    ],
+    "seed_selection_and_sowing": [
+      "Use improved moth bean varieties.",
+      "Sow seeds 30 cm apart at onset of monsoon."
+    ],
+    "irrigation_and_fertilization": [
+      "Rainfed crop; supplementary irrigation if drought occurs.",
+      "Apply small dose of phosphorus at sowing."
+    ],
+    "weed_and_pest_management": [
+      "Weed once at 20–25 days.",
+      "Control sucking pests with neem spray."
+    ],
+    "growth_monitoring": [
+      "Check crop during flowering and podding stages."
+    ],
+    "harvesting": [
+      "Harvest when most pods turn yellow-brown.",
+      "Dry and thresh properly before storage."
+    ]
+  },
+  "mungbean": {
+    "land_preparation": [
+      "Plough field 2 times and prepare fine seedbed.",
+      "Ensure soil has good drainage."
+    ],
+    "seed_selection_and_sowing": [
+      "Use certified mungbean seeds.",
+      "Sow 25–30 cm apart in rows."
+    ],
+    "irrigation_and_fertilization": [
+      "Usually rainfed; irrigate at flowering and pod filling if needed.",
+      "Apply phosphorus at sowing."
+    ],
+    "weed_and_pest_management": [
+      "Weed manually at 20–25 days.",
+      "Control aphids and whiteflies with neem or recommended insecticide."
+    ],
+    "growth_monitoring": [
+      "Observe crop weekly for pest or disease symptoms."
+    ],
+    "harvesting": [
+      "Harvest when 70–80% pods turn black.",
+      "Thresh immediately to avoid shattering."
+    ]
+  },
+  "lentil": {
+    "land_preparation": [
+      "Plough field once deeply and twice lightly.",
+      "Level field to avoid waterlogging."
+    ],
+    "seed_selection_and_sowing": [
+      "Use disease-free certified seeds.",
+      "Sow seeds at 30 cm spacing in rows."
+    ],
+    "irrigation_and_fertilization": [
+      "Rainfed crop; irrigate only at flowering and pod filling.",
+      "Apply phosphorus at sowing."
+    ],
+    "weed_and_pest_management": [
+      "Weed once at 25–30 days.",
+      "Monitor for rust and aphids; spray if needed."
+    ],
+    "growth_monitoring": [
+      "Check crop for uniform growth and flowering."
+    ],
+    "harvesting": [
+      "Harvest when leaves dry and pods turn brown.",
+      "Thresh after drying for 2–3 days."
+    ]
+  },
+  "blackgram": {
+    "land_preparation": [
+      "Plough 2–3 times to make fine tilth.",
+      "Level field for uniform sowing."
+    ],
+    "seed_selection_and_sowing": [
+      "Use certified blackgram seeds.",
+      "Sow at 30 cm row spacing."
+    ],
+    "irrigation_and_fertilization": [
+      "Mostly rainfed; irrigate at pod development if dry.",
+      "Apply phosphorus at sowing."
+    ],
+    "weed_and_pest_management": [
+      "Weed manually at 20–25 days.",
+      "Control whiteflies and aphids using neem spray."
+    ],
+    "growth_monitoring": [
+      "Check crop weekly for pest infestations."
+    ],
+    "harvesting": [
+      "Harvest when 80% pods mature black.",
+      "Dry and thresh immediately."
+    ]
+  },
+  "pomegranate": {
+    "land_preparation": [
+      "Plant in well-drained loamy soil.",
+      "Maintain spacing of 4–5 m between plants."
+    ],
+    "seed_selection_and_sowing": [
+      "Use air-layered or grafted plants.",
+      "Plant at onset of monsoon."
+    ],
+    "irrigation_and_fertilization": [
+      "Irrigate weekly during summer.",
+      "Apply 250 g N, 125 g P, 125 g K per tree yearly."
+    ],
+    "weed_and_pest_management": [
+      "Control fruit borer with neem extract.",
+      "Monitor for aphids and thrips."
+    ],
+    "growth_monitoring": [
+      "Check tree health, fruit set, and flowering."
+    ],
+    "harvesting": [
+      "Harvest when fruits turn deep red.",
+      "Handle carefully to avoid bruising."
+    ]
+  },
+  "banana": {
+    "land_preparation": [
+      "Select loamy soil with good drainage.",
+      "Dig pits of 45x45x45 cm and fill with compost."
+    ],
+    "seed_selection_and_sowing": [
+      "Use tissue culture plants or healthy suckers.",
+      "Plant at spacing of 1.5 x 1.5 m."
+    ],
+    "irrigation_and_fertilization": [
+      "Irrigate every 7–10 days.",
+      "Apply FYM and NPK fertilizers in 3–4 splits."
+    ],
+    "weed_and_pest_management": [
+      "Weed regularly or mulch to suppress weeds.",
+      "Control banana weevil and leaf spot disease using neem spray."
+    ],
+    "growth_monitoring": [
+      "Check weekly for plant height, leaf health, and bunch support."
+    ],
+    "harvesting": [
+      "Harvest 12–15 months after planting.",
+      "Handle bunches carefully to avoid bruising."
+    ]
+  },
+  "mango": {
+    "land_preparation": [
+      "Select well-drained loamy soil.",
+      "Dig pits 1x1x1 m and fill with compost."
+    ],
+    "seed_selection_and_sowing": [
+      "Use grafted saplings of improved varieties.",
+      "Plant during monsoon or spring."
+    ],
+    "irrigation_and_fertilization": [
+      "Irrigate young plants every 7–10 days.",
+      "Apply NPK and FYM yearly around the tree basin."
+    ],
+    "weed_and_pest_management": [
+      "Remove weeds from tree basins.",
+      "Control mango hopper and powdery mildew with sprays."
+    ],
+    "growth_monitoring": [
+      "Check flowering, fruit set, and pruning needs."
+    ],
+    "harvesting": [
+      "Harvest fruits when they mature but before ripening.",
+      "Store in cool, dry place."
+    ]
+  },
+  "grapes": {
+    "land_preparation": [
+      "Prepare deep, well-drained sandy loam soil.",
+      "Install support system (trellis) before planting."
+    ],
+    "seed_selection_and_sowing": [
+      "Use grafted or rooted cuttings of good variety.",
+      "Plant vines 2–3 m apart in rows."
+    ],
+    "irrigation_and_fertilization": [
+      "Irrigate weekly in summer.",
+      "Apply FYM and NPK fertilizers in splits."
+    ],
+    "weed_and_pest_management": [
+      "Remove weeds from vineyard rows.",
+      "Control powdery mildew and downy mildew with fungicide."
+    ],
+    "growth_monitoring": [
+      "Train vines on trellis and prune as needed.",
+      "Check for pest/disease infestation."
+    ],
+    "harvesting": [
+      "Harvest when berries are fully ripe and sweet.",
+      "Handle carefully to avoid crushing."
+    ]
+  },
+  "watermelon": {
+    "land_preparation": [
+      "Prepare sandy loam soil with good drainage.",
+      "Make ridges and furrows for sowing."
+    ],
+    "seed_selection_and_sowing": [
+      "Use hybrid seeds.",
+      "Sow 1–2 seeds per pit at 1.5–2 m spacing."
+    ],
+    "irrigation_and_fertilization": [
+      "Irrigate every 7–10 days.",
+      "Apply NPK fertilizer in splits."
+    ],
+    "weed_and_pest_management": [
+      "Weed manually or use mulch.",
+      "Control aphids and fruit fly using traps or neem spray."
+    ],
+    "growth_monitoring": [
+      "Check vines weekly for growth and fruit setting."
+    ],
+    "harvesting": [
+      "Harvest when fruit sounds hollow on tapping.",
+      "Handle carefully for storage and transport."
+    ]
+  },
+  "muskmelon": {
+    "land_preparation": [
+      "Prepare sandy loam soil during summer.",
+      "Make raised beds or mounds 30–40 cm high."
+    ],
+    "seed_selection_and_sowing": [
+      "Use high-yielding hybrid seeds.",
+      "Sow 2–3 seeds per pit at 1–1.5 m spacing."
+    ],
+    "irrigation_and_fertilization": [
+      "Irrigate lightly every week.",
+      "Stop irrigation before harvesting.",
+      "Apply 60:40:40 NPK per hectare."
+    ],
+    "weed_and_pest_management": [
+      "Control fruit fly with pheromone traps.",
+      "Weed regularly or use mulch."
+    ],
+    "growth_monitoring": [
+      "Monitor vine growth, flowering, and fruit setting."
+    ],
+    "harvesting": [
+      "Harvest when fruits emit sweet aroma and slip easily from stem.",
+      "Handle carefully to prevent cracking."
+    ]
+  },
+  "apple": {
+    "land_preparation": [
+      "Grow in hilly regions with spacing 4–5 m.",
+      "Prepare pits and add compost/FYM."
+    ],
+    "seed_selection_and_sowing": [
+      "Use grafted saplings of suitable varieties.",
+      "Plant during dormant season."
+    ],
+    "irrigation_and_fertilization": [
+      "Irrigate during summer every 10–15 days.",
+      "Apply FYM + NPK annually."
+    ],
+    "weed_and_pest_management": [
+      "Control scab with protective sprays.",
+      "Monitor for aphids and mites."
+    ],
+    "growth_monitoring": [
+      "Check flowering, fruit set, and leaf health weekly."
+    ],
+    "harvesting": [
+      "Harvest when fruits are firm and red.",
+      "Handle carefully to prevent bruising."
+    ]
+  },
+  "orange": {
+    "land_preparation": [
+      "Plant in well-drained sandy loam, spacing 6 m.",
+      "Add compost/FYM in pits before planting."
+    ],
+    "seed_selection_and_sowing": [
+      "Use budded/grafted seedlings.",
+      "Plant during monsoon."
+    ],
+    "irrigation_and_fertilization": [
+      "Irrigate weekly during summer.",
+      "Apply 500 g N, 200 g P, 300 g K per tree/year."
+    ],
+    "weed_and_pest_management": [
+      "Control citrus psylla with neem oil or insecticide.",
+      "Remove weeds from tree basins."
+    ],
+    "growth_monitoring": [
+      "Check tree growth, flowering, and fruit development."
+    ],
+    "harvesting": [
+      "Harvest when skin turns bright orange.",
+      "Handle carefully to avoid damage."
+    ]
+  },
+  "papaya": {
+    "land_preparation": [
+      "Plant seedlings in pits 2 m apart.",
+      "Add compost or well-decomposed manure to pits."
+    ],
+    "seed_selection_and_sowing": [
+      "Use healthy papaya seedlings.",
+      "Plant during monsoon or spring."
+    ],
+    "irrigation_and_fertilization": [
+      "Irrigate every 10 days in summer.",
+      "Apply NPK every 3 months."
+    ],
+    "weed_and_pest_management": [
+      "Watch for papaya mosaic; remove infected plants.",
+      "Weed around plants regularly."
+    ],
+    "growth_monitoring": [
+      "Check plant growth and leaf health weekly."
+    ],
+    "harvesting": [
+      "Harvest fruits when skin starts yellowing.",
+      "Handle fruits carefully for sale or consumption."
+    ]
+  },
+  "coconut": {
+    "land_preparation": [
+      "Plant seedlings in pits 7–8 m apart.",
+      "Ensure soil is fertile and well-drained."
+    ],
+    "seed_selection_and_sowing": [
+      "Use quality seedlings of tall or hybrid varieties.",
+      "Plant during monsoon for better survival."
+    ],
+    "irrigation_and_fertilization": [
+      "Irrigate twice a week in summer.",
+      "Apply FYM + NPK twice yearly."
+    ],
+    "weed_and_pest_management": [
+      "Control rhinoceros beetle with sand and neem cake.",
+      "Remove weeds around palm basin."
+    ],
+    "growth_monitoring": [
+      "Check tree growth and nut formation regularly."
+    ],
+    "harvesting": [
+      "Harvest nuts every 45 days after 6 years.",
+      "Handle carefully to avoid damage."
+    ]
+  },
+  "cotton": {
+    "land_preparation": [
+      "Sow in black soil with good drainage.",
+      "Maintain spacing of 75 cm between rows."
+    ],
+    "seed_selection_and_sowing": [
+      "Select high-quality cotton seeds.",
+      "Sow directly or as per recommended method."
+    ],
+    "irrigation_and_fertilization": [
+      "Irrigate at flowering and boll development stages.",
+      "Apply 100:50:50 NPK per hectare."
+    ],
+    "weed_and_pest_management": [
+      "Control bollworms with pheromone traps.",
+      "Weed 2–3 times during crop cycle."
+    ],
+    "growth_monitoring": [
+      "Check crop for boll formation and pest infestation."
+    ],
+    "harvesting": [
+      "Harvest when bolls burst open.",
+      "Pick clean, dry cotton."
+    ]
+  },
+  "jute": {
+    "land_preparation": [
+      "Prepare loamy soil by ploughing 3–4 times.",
+      "Level and prepare seedbed."
+    ],
+    "seed_selection_and_sowing": [
+      "Use certified jute seeds.",
+      "Broadcast or line sow with 30 cm spacing."
+    ],
+    "irrigation_and_fertilization": [
+      "Rainfed crop; irrigate only during drought.",
+      "Apply 40:20:40 NPK per hectare."
+    ],
+    "weed_and_pest_management": [
+      "Weed at 15 and 30 days after sowing.",
+      "Control stem weevil if observed."
+    ],
+    "growth_monitoring": [
+      "Check crop growth regularly.",
+      "Ensure plants are healthy and tall."
+    ],
+    "harvesting": [
+      "Harvest when plants shed flowers (100–120 days).",
+      "Ret stems in water for fibre extraction."
+    ]
+  },
+  "coffee": {
+    "land_preparation": [
+      "Choose shaded, well-drained soil in hilly area.",
+      "Prepare pits with compost before planting."
+    ],
+    "seed_selection_and_sowing": [
+      "Use seedlings from coffee nurseries.",
+      "Transplant during rainy season."
+    ],
+    "irrigation_and_fertilization": [
+      "Irrigate during dry months.",
+      "Apply compost and NPK twice a year."
+    ],
+    "weed_and_pest_management": [
+      "Control coffee borer with traps.",
+      "Weed regularly to keep soil clean."
+    ],
+    "growth_monitoring": [
+      "Check for flowering and berry development.",
+      "Prune old branches regularly."
+    ],
+    "harvesting": [
+      "Harvest ripe red berries by hand.",
+      "Process immediately for quality coffee."
+    ]
+  }
+}

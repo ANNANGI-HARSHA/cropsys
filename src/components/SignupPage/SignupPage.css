@@ -1,0 +1,104 @@
+/* SignupPage.css - Professional signup form styling */
+.signup-bg {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #f6fff8 60%, #e0f7fa 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.signup-container {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(40,167,69,0.10), 0 2px 8px rgba(40,167,69,0.08);
+  padding: 48px 38px 38px 38px;
+  max-width: 400px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.signup-logo {
+  margin-bottom: 18px;
+}
+.signup-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #28a745;
+  margin-bottom: 8px;
+  text-align: center;
+}
+.signup-desc {
+  font-size: 1.08rem;
+  color: #234d20;
+  margin-bottom: 22px;
+  text-align: center;
+}
+.signup-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.signup-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #28a745;
+  margin-bottom: 4px;
+}
+.signup-input {
+  padding: 10px 14px;
+  font-size: 1.08rem;
+  border: 1px solid #e6f4ea;
+  border-radius: 8px;
+  background: #f6fff8;
+  margin-bottom: 8px;
+  transition: border-color 0.2s;
+}
+.signup-input:focus {
+  border-color: #28a745;
+  outline: none;
+}
+.signup-btn {
+  margin-top: 10px;
+  padding: 12px 0;
+  font-size: 1.12rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #28a745 0%, #43cea2 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(40,167,69,0.10);
+  cursor: pointer;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+.signup-btn:hover {
+  background: linear-gradient(90deg, #43cea2 0%, #28a745 100%);
+  box-shadow: 0 4px 16px rgba(40,167,69,0.18);
+}
+.signup-error {
+  color: #d32f2f;
+  font-size: 1rem;
+  margin-bottom: 8px;
+  text-align: center;
+}
+.signup-links {
+  margin-top: 18px;
+  font-size: 1rem;
+  color: #234d20;
+  text-align: center;
+}
+.signup-link {
+  color: #28a745;
+  font-weight: 700;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+.signup-link:hover {
+  color: #185a9d;
+}
+@media (max-width: 600px) {
+  .signup-container {
+    padding: 24px 8px;
+    max-width: 98vw;
+  }
+}

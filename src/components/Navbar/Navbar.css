@@ -1,0 +1,265 @@
+/* --- Professional Crop System Navbar Styling --- */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.navbar {
+  width: 100vw;
+  max-width: 2000px;
+  min-width: 800px;
+  margin: 0 auto 0 auto;
+  background: linear-gradient(90deg, #e6f4ea 0%, #d4f3e2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  min-height: 73px;
+  box-shadow: 0 4px 16px rgba(34,139,34,0.10);
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  position: relative;
+  z-index: 10;
+}
+.navbar-logo-img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(34,139,34,0.08);
+  object-fit: cover;
+  display: block;
+}
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+.navbar-logo {
+  margin-right: 22px;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(34,139,34,0.08);
+  padding: 6px;
+}
+.navbar-title-block {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  gap: 2px;
+}
+.navbar-title {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #228B22;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px rgba(34,139,34,0.08);
+}
+.navbar-right {
+  display: flex;
+  align-items: center;
+}
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.navbar-links li {
+  margin: 0;
+}
+.navbar-links a {
+  color: #234d20;
+  text-decoration: none;
+  font-size: 1.18rem;
+  font-weight: 500;
+  padding: 6px 18px;
+  transition: color 0.32s cubic-bezier(0.4,0,0.2,1) 0.08s,
+              box-shadow 0.32s cubic-bezier(0.4,0,0.2,1) 0.08s,
+              background 0.32s cubic-bezier(0.4,0,0.2,1) 0.08s,
+              border-radius 0.32s cubic-bezier(0.4,0,0.2,1) 0.08s,
+              opacity 0.32s cubic-bezier(0.4,0,0.2,1) 0.08s,
+              transform 0.32s cubic-bezier(0.4,0,0.2,1) 0.08s;
+  position: relative;
+  border-radius: 0;
+  box-shadow: none;
+}
+.navbar-links a.active::after,
+.navbar-links a:focus::after,
+.navbar-links a:hover::after {
+  content: '';
+  display: block;
+  height: 2px;
+  width: 80%;
+  background: #228B22;
+  border-radius: 1px;
+  position: absolute;
+  left: 10%;
+  bottom: -4px;
+  opacity: 1;
+  transform: scaleX(1);
+  transition: opacity 0.32s cubic-bezier(0.4,0,0.2,1) 0.08s,
+              transform 0.32s cubic-bezier(0.4,0,0.2,1) 0.08s;
+}
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 16px;
+  }
+  .navbar-links {
+    gap: 18px;
+  }
+  .navbar-title {
+    font-size: 1.1rem;
+  }
+/* FeedbackFormPage.css */
+.feedback-form-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  border-radius: 12px;
+  background: #f0fef5;
+  box-shadow: 0 4px 16px rgba(34,139,34,0.08);
+}
+.feedback-form-container h2 {
+  color: #228B22;
+  margin-bottom: 16px;
+  text-align: center;
+}
+.feedback-form-container input,
+.feedback-form-container textarea,
+.feedback-form-container button {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+.feedback-form-container button {
+  background-color: #228B22;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+.feedback-form-container button:hover {
+  background-color: #196619;
+}
+.feedback-link {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #234d20;
+  font-weight: 500;
+  font-size: 1.18rem;
+  text-decoration: none;
+}
+
+.feedback-link:hover {
+  color: #228B22;
+}
+.feedback-link svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+/* Drone AI Button Styling */
+.drone-ai-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white !important;
+  padding: 8px 20px !important;
+  border-radius: 25px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+  transition: all 0.3s ease;
+}
+
+.drone-ai-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+}
+
+.drone-ai-link::after {
+  display: none !important;
+}
+
+/* Account Dropdown Styling */
+.account-dropdown {
+  position: relative;
+}
+
+.account-btn {
+  background: linear-gradient(135deg, #228B22, #196619);
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(34, 139, 34, 0.3);
+}
+
+.account-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(34, 139, 34, 0.4);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  min-width: 180px;
+  padding: 8px 0;
+  z-index: 1000;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown-menu a,
+.dropdown-menu button {
+  display: block;
+  width: 100%;
+  padding: 12px 20px;
+  color: #234d20;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  background: none;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu button:hover {
+  background: #e6f4ea;
+  color: #228B22;
+}
+
+.dropdown-menu button {
+  border-top: 1px solid #e0e0e0;
+  margin-top: 4px;
+  padding-top: 12px;
+}
+

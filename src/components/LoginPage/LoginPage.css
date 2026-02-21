@@ -1,0 +1,217 @@
+/* Error message styling */
+.login-error {
+  color: #d32f2f;
+  background: #ffebee;
+  border: 1px solid #ffcdd2;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  text-align: center;
+  font-size: 1em;
+}
+
+/* Captcha text styling */
+.login-captcha-text {
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.3em;
+  letter-spacing: 3px;
+  padding: 6px 18px;
+  border-radius: 6px;
+  border: 1.5px solid #c8e6c9;
+  user-select: none;
+  box-shadow: 0 1px 4px rgba(76, 175, 80, 0.4);
+}
+
+.login-captcha-instruction {
+  font-size: 0.98em;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+/* Split layout styles */
+.login-split-bg {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #e8f5e9 0%, #a5d6a7 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+}
+
+.login-split-container {
+  display: flex;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.15);
+  overflow: hidden;
+  max-width: 900px;
+  width: 100%;
+  transition: box-shadow 0.3s;
+}
+
+.login-split-left {
+  background: linear-gradient(135deg, #c8e6c9 60%, #a5d6a7 100%);
+  padding: 48px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 320px;
+  max-width: 380px;
+}
+
+.login-split-logo {
+  margin-bottom: 18px;
+  animation: popIn 0.7s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.7); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.login-split-title {
+  color: #2e7d32;
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 12px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.login-split-desc {
+  color: #2e7d32;
+  font-size: 1.08em;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* Right side */
+.login-split-right {
+  flex: 1;
+  padding: 48px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Login title */
+.login-title {
+  text-align: center;
+  color: #2e7d32;
+  font-size: 2em;
+  margin-bottom: 28px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Form styling */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.login-input {
+  padding: 12px;
+  border: 1px solid #bdbdbd;
+  border-radius: 7px;
+  font-size: 1em;
+  transition: border 0.2s, box-shadow 0.2s;
+  background: #f9fbe7;
+}
+
+.login-input:focus {
+  border: 1.5px solid #43a047;
+  outline: none;
+  box-shadow: 0 0 0 2px #c8e6c9;
+}
+
+/* Button */
+.login-btn {
+  padding: 12px;
+  background: linear-gradient(90deg, #43a047 60%, #388e3c 100%);
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  margin-top: 8px;
+  box-shadow: 0 2px 8px rgba(67, 160, 71, 0.2);
+}
+
+.login-btn:hover {
+  background: linear-gradient(90deg, #388e3c 60%, #2e7d32 100%);
+  box-shadow: 0 4px 16px rgba(56, 142, 60, 0.25);
+}
+
+/* Links */
+.login-links {
+  text-align: center;
+  margin-top: 18px;
+  color: #2e7d32;
+  font-size: 1em;
+}
+
+.login-link {
+  color: #2e7d32;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 4px;
+  transition: color 0.2s;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+  color: #1b5e20;
+}
+
+/* Captcha block */
+.login-captcha-block {
+  margin-top: 10px;
+}
+
+.login-captcha-img {
+  margin: 8px 0 4px 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .login-split-container {
+    flex-direction: column;
+    max-width: 98vw;
+  }
+  .login-split-left, .login-split-right {
+    max-width: 100%;
+    padding: 32px 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .login-split-bg {
+    padding: 0;
+  }
+  .login-split-container {
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .login-split-left, .login-split-right {
+    padding: 22px 12px;
+  }
+  .login-title {
+    font-size: 1.5em;
+  }
+}
